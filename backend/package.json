@@ -1,0 +1,20 @@
+{
+  "dependencies": {
+    "@aws-sdk/client-dynamodb": "^3.873.0",
+    "@aws-sdk/lib-dynamodb": "^3.873.0",
+    "aws-lambda": "^1.0.7",
+    "aws-sdk": "^2.1692.0",
+    "axios": "^1.11.0",
+    "date-fns": "^4.1.0",
+    "uuid": "^11.1.0"
+  },
+  "scripts": {
+    "build": "tsc",
+    "clean": "rm -rf dist node_modules package-lock.json",
+    "start": "tsc --watch"
+  },
+  "devDependencies": {
+    "@types/aws-lambda": "^8.10.152",
+    "@types/node": "^24.3.0"
+  }
+}
